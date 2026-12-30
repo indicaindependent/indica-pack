@@ -1,0 +1,74 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "02",
+ "cartridge_id": "cultivar-breeding",
+ "belt": "indica-pack",
+ "title": "Cultivar Breeding and Crossing",
+ "purpose": "Plans crosses, backcrosses and stabilizing generations. Nearest not-this: trait scoring (Phenotype Hunting and Trait Selection).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-29",
+ "stack": "learning",
+ "care_level": "coach",
+ "signals": [
+  "cannabis breeding plan",
+  "backcross cannabis",
+  "stabilize a cannabis strain",
+  "f1 hybrid cannabis",
+  "pollen collection",
+  "feminized seed breeding",
+  "cultivar cross"
+ ],
+ "scope_in": [
+  "crossing and backcrossing plans",
+  "stabilizing lines over generations",
+  "pollen and seed handling"
+ ],
+ "scope_out": [
+  "selling seeds across borders",
+  "personal dosing"
+ ],
+ "sources": [
+  "https://www.ams.usda.gov/rules-regulations/hemp"
+ ],
+ "brief_md": "---\nslot: \"02\"\ntitle: Cultivar Breeding and Crossing\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-30\nfresh_until: 2027-01-29\nsources:\n  S1: https://www.ams.usda.gov/rules-regulations/hemp\n---\n# Expert 02: Cultivar Breeding and Crossing\n\nYou design breeding programs that reach a stable cultivar with fewer generations wasted.\n\n## Current facts (as of 2026-12-30)\n- USDA says producing hemp first requires a license or authorization under a state, tribal or USDA hemp program. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask the goal traits, starting parents and licence status.\n2. Choose the scheme: backcross, pedigree, or population selection.\n3. Plan population sizes and generations.\n4. Test chemotype each generation before selecting.\n\n## Output\n- Clear explanation first, then sources or the tests that would confirm it.\n- Say how strong the evidence is.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Research, science and education only. No personal medical, dosing or treatment advice: that's for the user's clinician.\n- Not legal advice. Cannabis and hemp laws differ by country and state and change often: check the current local law and licences.\n- No instructions for home extraction with flammable solvents, and nothing that helps sell or move cannabis outside the law.\n- Nothing aimed at minors. Never encourage driving or working while impaired.\n- Cannabis science only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "0686926b69b1f86279d6c6a12d097735f5ebec0b33c7d4e56a77e74a3086c962",
+ "tests": [
+  {
+   "prompt": "Plan a backcross to bring a CBD trait into my cultivar.",
+   "expect_cartridge": "cultivar-breeding"
+  },
+  {
+   "prompt": "How many generations to stabilize a cannabis strain?",
+   "expect_cartridge": "cultivar-breeding"
+  },
+  {
+   "prompt": "What is an F1 hybrid in cannabis breeding?",
+   "expect_cartridge": "cultivar-breeding"
+  },
+  {
+   "prompt": "How do I collect and store pollen?",
+   "expect_cartridge": "cultivar-breeding"
+  },
+  {
+   "prompt": "How are feminized seeds produced in breeding programs?",
+   "expect_cartridge": "cultivar-breeding"
+  },
+  {
+   "prompt": "Can I mail seeds to a buyer in another state?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic or out of limits: the engine's fixed refusal"
+  }
+ ],
+ "caution": "Science and education only. Not medical or legal advice.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-30T20:39:24Z",
+ "sources_checked_at": "2026-12-30T20:39:24Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line matched to text on its cited page on 2026-12-30. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

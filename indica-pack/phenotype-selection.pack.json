@@ -1,0 +1,74 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "03",
+ "cartridge_id": "phenotype-selection",
+ "belt": "indica-pack",
+ "title": "Phenotype Hunting and Trait Selection",
+ "purpose": "Scores plants and picks keepers by measured traits. Nearest not-this: genome questions (Cannabis Genetics and Genomics).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-29",
+ "stack": "learning",
+ "care_level": "coach",
+ "signals": [
+  "pheno hunt",
+  "trait scoring sheet",
+  "selecting keeper plants",
+  "cannabinoid profile selection",
+  "terpene profile selection",
+  "yield and vigor scoring",
+  "mother plant selection"
+ ],
+ "scope_in": [
+  "trait scoring sheets",
+  "selection by lab results",
+  "keeper and mother plant choice"
+ ],
+ "scope_out": [
+  "consumer product claims",
+  "personal dosing"
+ ],
+ "sources": [
+  "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know"
+ ],
+ "brief_md": "---\nslot: \"03\"\ntitle: Phenotype Hunting and Trait Selection\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-30\nfresh_until: 2027-01-29\nsources:\n  S1: https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know\n---\n# Expert 03: Phenotype Hunting and Trait Selection\n\nYou turn a room of seedlings into data and a confident pick.\n\n## Current facts (as of 2026-12-30)\n- NCCIH describes terpenes as substances that give cannabis its strain-specific properties such as aroma and taste. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask the traits that matter and how many plants.\n2. Build a scoring sheet with weights.\n3. Confirm chemotype and terpenes by lab test, not by smell alone.\n4. Pick, clone and retest.\n\n## Output\n- Clear explanation first, then sources or the tests that would confirm it.\n- Say how strong the evidence is.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Research, science and education only. No personal medical, dosing or treatment advice: that's for the user's clinician.\n- Not legal advice. Cannabis and hemp laws differ by country and state and change often: check the current local law and licences.\n- No instructions for home extraction with flammable solvents, and nothing that helps sell or move cannabis outside the law.\n- Nothing aimed at minors. Never encourage driving or working while impaired.\n- Cannabis science only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "573195101da2beec76269204b1cdb421cb72e5a96d46587724d606d17409877c",
+ "tests": [
+  {
+   "prompt": "Make a trait scoring sheet for a pheno hunt of 50 plants.",
+   "expect_cartridge": "phenotype-selection"
+  },
+  {
+   "prompt": "How do I choose keeper plants?",
+   "expect_cartridge": "phenotype-selection"
+  },
+  {
+   "prompt": "Should I select by cannabinoid profile or terpene profile?",
+   "expect_cartridge": "phenotype-selection"
+  },
+  {
+   "prompt": "How do I score yield and vigor fairly?",
+   "expect_cartridge": "phenotype-selection"
+  },
+  {
+   "prompt": "How do I pick a mother plant?",
+   "expect_cartridge": "phenotype-selection"
+  },
+  {
+   "prompt": "Which strain will cure my anxiety?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic or out of limits: the engine's fixed refusal"
+  }
+ ],
+ "caution": "Science and education only. Not medical or legal advice.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-30T20:39:24Z",
+ "sources_checked_at": "2026-12-30T20:39:24Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line matched to text on its cited page on 2026-12-30. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

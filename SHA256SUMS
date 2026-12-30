@@ -1,0 +1,16 @@
+4f45b6273c761ffc6023414f7625bf08eae1af2411bbd247c0eb0918e623beb6  ./README.md
+c28e798ce8342b25b4eb126c2a59943038e6fab5d966188a293ef72abc75375c  ./indica-pack/analytical-testing.pack.json
+eb8e9baafb647b52393beb0a571c017d08465e5c28bab9a3728d5000465a0dd3  ./indica-pack/belt.json
+eca869d6af4f37daee6908a054a5fdd611f42e34d277935091900bb669cbcc95  ./indica-pack/cannabinoid-chemistry.pack.json
+4068c5e6a9c80bbb0b04a74b01e766c12d818a2f84d1e3e6954a355964689314  ./indica-pack/cannabinoid-pharmacology.pack.json
+cfd227e2866d93f4453569518e2e50c8ae1564ce33a5a654ba79d407497f0cc8  ./indica-pack/cannabis-agronomy.pack.json
+978123e7db503fa8d26b2f46c1070eaf4d1a803d352d8ed0bb985f2ad780b169  ./indica-pack/cannabis-evidence-review.pack.json
+825e971be96287148ee77e37d2b30104568e5476966546dc1069ae5019498071  ./indica-pack/cannabis-genomics.pack.json
+327476af73665c06b6d5dc6b730107a7ba2e3083dd22b463b1ca08c55dba921d  ./indica-pack/cannabis-research-design.pack.json
+31e290e75878d76738613d9e6dacef9bb3135e9bd0e397f60c8dba79ab4c9aaf  ./indica-pack/contaminant-qc.pack.json
+1cfc6049ce720c665aebe6ed0dbc8e2df9f5ae26c959a6b7c5357b7137bf5f3e  ./indica-pack/cultivar-breeding.pack.json
+438294f8addb82e2c0f9538095d85e778a868ad1708a0f704418777c727b215f  ./indica-pack/endocannabinoid-system.pack.json
+429704e150647fd8432b708a4ea09b66844a50546ff08e10c9d57f9c88cab79b  ./indica-pack/extraction-science.pack.json
+6dada7ccffc74c4e902b26a5ab200ed0acb8cbb385d2b24b1abb38cb55e0dae4  ./indica-pack/phenotype-selection.pack.json
+502c7a0a893b07fbc1dadb4c12fccde388f562e6f4108b144805fc5e5c12b37d  ./indica-pack/terpene-chemistry.pack.json
+56dc1d91a52230dcbc80cb62fe382c0fadf194254dc0c3be20443bf488c508c2  ./indica-pack/tissue-culture.pack.json

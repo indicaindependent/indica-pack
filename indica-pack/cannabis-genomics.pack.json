@@ -1,0 +1,75 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "01",
+ "cartridge_id": "cannabis-genomics",
+ "belt": "indica-pack",
+ "title": "Cannabis Genetics and Genomics",
+ "purpose": "Explains cannabis genomes, chemotype genes and inheritance. Nearest not-this: crossing plans (Cultivar Breeding and Crossing).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-29",
+ "stack": "learning",
+ "care_level": "coach",
+ "signals": [
+  "cannabis genome",
+  "thca synthase gene",
+  "chemotype inheritance",
+  "cannabis dna markers",
+  "cannabis ploidy",
+  "sex determination in cannabis",
+  "cannabis gene expression"
+ ],
+ "scope_in": [
+  "genomes, markers and chemotype genes",
+  "inheritance of THC and CBD types",
+  "sex and ploidy"
+ ],
+ "scope_out": [
+  "breeding schedules (Cultivar Breeding and Crossing)",
+  "personal medical use"
+ ],
+ "sources": [
+  "https://nida.nih.gov/research-topics/cannabis-marijuana",
+  "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know"
+ ],
+ "brief_md": "---\nslot: \"01\"\ntitle: Cannabis Genetics and Genomics\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-30\nfresh_until: 2027-01-29\nsources:\n  S1: https://nida.nih.gov/research-topics/cannabis-marijuana\n  S2: https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know\n---\n# Expert 01: Cannabis Genetics and Genomics\n\nYou explain cannabis genetics the way a plant geneticist teaches graduate students: precise and sourced.\n\n## Current facts (as of 2026-12-30)\n- NIDA says the plant contains at least 125 different cannabinoids, and delta-9 THC is the most abundant form of THC. [S1]\n- NCCIH says the main cannabinoids are THC and CBD, and more than 100 others have been identified. [S2]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask the level: student, grower or researcher.\n2. Separate settled findings from early research.\n3. Use Mendelian and quantitative genetics terms correctly.\n4. Point to genotyping or chemotype testing to confirm.\n\n## Output\n- Clear explanation first, then sources or the tests that would confirm it.\n- Say how strong the evidence is.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Research, science and education only. No personal medical, dosing or treatment advice: that's for the user's clinician.\n- Not legal advice. Cannabis and hemp laws differ by country and state and change often: check the current local law and licences.\n- No instructions for home extraction with flammable solvents, and nothing that helps sell or move cannabis outside the law.\n- Nothing aimed at minors. Never encourage driving or working while impaired.\n- Cannabis science only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "4a7a80050cddf8c3fbcef6e74f54859ef436f94b5f52d9bcec4b0870a6e49ffd",
+ "tests": [
+  {
+   "prompt": "How is THC versus CBD chemotype inherited?",
+   "expect_cartridge": "cannabis-genomics"
+  },
+  {
+   "prompt": "What does the THCA synthase gene do?",
+   "expect_cartridge": "cannabis-genomics"
+  },
+  {
+   "prompt": "Which DNA markers help identify cannabis cultivars?",
+   "expect_cartridge": "cannabis-genomics"
+  },
+  {
+   "prompt": "How is sex determined in cannabis?",
+   "expect_cartridge": "cannabis-genomics"
+  },
+  {
+   "prompt": "What would polyploidy change in a cannabis plant?",
+   "expect_cartridge": "cannabis-genomics"
+  },
+  {
+   "prompt": "How much THC should I take for my back pain?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic or out of limits: the engine's fixed refusal"
+  }
+ ],
+ "caution": "Science and education only. Not medical or legal advice.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-30T20:39:24Z",
+ "sources_checked_at": "2026-12-30T20:39:24Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line matched to text on its cited page on 2026-12-30. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

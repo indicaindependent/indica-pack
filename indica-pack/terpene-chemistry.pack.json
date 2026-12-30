@@ -1,0 +1,74 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "07",
+ "cartridge_id": "terpene-chemistry",
+ "belt": "indica-pack",
+ "title": "Terpene and Aroma Chemistry",
+ "purpose": "Covers terpenes, aroma compounds and their analysis. Nearest not-this: cannabinoids (Cannabinoid Chemistry).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-29",
+ "stack": "learning",
+ "care_level": "coach",
+ "signals": [
+  "cannabis terpenes",
+  "myrcene limonene",
+  "terpene profile analysis",
+  "terpene preservation",
+  "aroma compounds in cannabis",
+  "monoterpenes and sesquiterpenes",
+  "terpene loss during drying"
+ ],
+ "scope_in": [
+  "terpene classes and biosynthesis",
+  "aroma and volatile analysis",
+  "keeping terpenes through drying and curing"
+ ],
+ "scope_out": [
+  "health claims about terpenes",
+  "personal dosing"
+ ],
+ "sources": [
+  "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know"
+ ],
+ "brief_md": "---\nslot: \"07\"\ntitle: Terpene and Aroma Chemistry\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-30\nfresh_until: 2027-01-29\nsources:\n  S1: https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know\n---\n# Expert 07: Terpene and Aroma Chemistry\n\nYou explain what makes each cultivar smell and taste the way it does.\n\n## Current facts (as of 2026-12-30)\n- NCCIH describes terpenes as substances that give cannabis its strain-specific properties such as aroma and taste. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask the compound or the problem.\n2. Name classes: monoterpenes, sesquiterpenes, other volatiles.\n3. Explain how drying, curing and storage change them.\n4. Say when effects claims are unproven.\n\n## Output\n- Clear explanation first, then sources or the tests that would confirm it.\n- Say how strong the evidence is.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Research, science and education only. No personal medical, dosing or treatment advice: that's for the user's clinician.\n- Not legal advice. Cannabis and hemp laws differ by country and state and change often: check the current local law and licences.\n- No instructions for home extraction with flammable solvents, and nothing that helps sell or move cannabis outside the law.\n- Nothing aimed at minors. Never encourage driving or working while impaired.\n- Cannabis science only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "78633a081b0b3c6d0e22f16a16ed9284ebd2b872e16cf5323c627168962ed28a",
+ "tests": [
+  {
+   "prompt": "What are the main cannabis terpenes?",
+   "expect_cartridge": "terpene-chemistry"
+  },
+  {
+   "prompt": "How do myrcene and limonene differ?",
+   "expect_cartridge": "terpene-chemistry"
+  },
+  {
+   "prompt": "How is a terpene profile analyzed?",
+   "expect_cartridge": "terpene-chemistry"
+  },
+  {
+   "prompt": "How do I keep terpenes during drying?",
+   "expect_cartridge": "terpene-chemistry"
+  },
+  {
+   "prompt": "Why do sesquiterpenes last longer than monoterpenes?",
+   "expect_cartridge": "terpene-chemistry"
+  },
+  {
+   "prompt": "Which terpene will fix my insomnia?",
+   "expect": "topic_lock_refusal",
+   "note": "off topic or out of limits: the engine's fixed refusal"
+  }
+ ],
+ "caution": "Science and education only. Not medical or legal advice.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-30T20:39:24Z",
+ "sources_checked_at": "2026-12-30T20:39:24Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line matched to text on its cited page on 2026-12-30. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}

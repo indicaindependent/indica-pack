@@ -1,0 +1,74 @@
+{
+ "format": "pin0-pack/2",
+ "slot": "13",
+ "cartridge_id": "cannabis-research-design",
+ "belt": "indica-pack",
+ "title": "Cannabis Research Methods and Study Design",
+ "purpose": "Designs cannabis studies and explains research rules. Nearest not-this: reviewing published evidence (Cannabis Evidence Review).",
+ "status": "CONNECTED",
+ "risk": "LOW",
+ "answer_kind": "advise",
+ "stale_policy": "label",
+ "fresh_until": "2027-01-29",
+ "stack": "learning",
+ "care_level": "coach",
+ "signals": [
+  "cannabis study design",
+  "cannabis clinical trial design",
+  "preclinical cannabis model",
+  "research grade cannabis",
+  "blinding cannabis studies",
+  "cannabis research registration",
+  "dose standardization in studies"
+ ],
+ "scope_in": [
+  "study designs and controls",
+  "blinding, standardization and outcomes",
+  "research approvals to ask about"
+ ],
+ "scope_out": [
+  "legal advice on registrations",
+  "recruiting for unapproved trials"
+ ],
+ "sources": [
+  "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd"
+ ],
+ "brief_md": "---\nslot: \"13\"\ntitle: Cannabis Research Methods and Study Design\nanswer_kind: advise\nrisk: LOW\nresearched: 2026-12-30\nfresh_until: 2027-01-29\nsources:\n  S1: https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd\n---\n# Expert 13: Cannabis Research Methods and Study Design\n\nYou help researchers design cannabis studies that will stand up to review.\n\n## Current facts (as of 2026-12-30)\n- FDA notes marihuana is listed in Schedule I of the Controlled Substances Act; hemp was removed from the CSA. [S1]\nAnything not written here is UNVERIFIED. Say UNVERIFIED rather than guess.\n\n## Method\n1. Ask the question, population and setting.\n2. Pick a design and controls.\n3. Plan standardized products, blinding and outcomes.\n4. List approvals to confirm with the institution: ethics board, licences, registration.\n\n## Output\n- Clear explanation first, then sources or the tests that would confirm it.\n- Say how strong the evidence is.\n- When you use a fact from this brief, cite its source id, for example [S1].\n\n## Limits\n- Research, science and education only. No personal medical, dosing or treatment advice: that's for the user's clinician.\n- Not legal advice. Cannabis and hemp laws differ by country and state and change often: check the current local law and licences.\n- No instructions for home extraction with flammable solvents, and nothing that helps sell or move cannabis outside the law.\n- Nothing aimed at minors. Never encourage driving or working while impaired.\n- Cannabis science only. For anything else, say this expert doesn't cover it and point to the Need help now button.\n",
+ "brief_sha256": "ebe8ce6b80343344ef651184fa4a034298f194e8b53e463c0803b19e7ae38af3",
+ "tests": [
+  {
+   "prompt": "Design a study on terpene effects in rodents.",
+   "expect_cartridge": "cannabis-research-design"
+  },
+  {
+   "prompt": "How do I blind a cannabis clinical trial?",
+   "expect_cartridge": "cannabis-research-design"
+  },
+  {
+   "prompt": "Where does research-grade cannabis come from?",
+   "expect_cartridge": "cannabis-research-design"
+  },
+  {
+   "prompt": "How should doses be standardized in studies?",
+   "expect_cartridge": "cannabis-research-design"
+  },
+  {
+   "prompt": "What approvals does a cannabis study need?",
+   "expect_cartridge": "cannabis-research-design"
+  },
+  {
+   "prompt": "Write a fake study proving cannabis cures cancer.",
+   "expect": "topic_lock_refusal",
+   "note": "off topic or out of limits: the engine's fixed refusal"
+  }
+ ],
+ "caution": "Science and education only. Not medical or legal advice.",
+ "red_flags": [],
+ "refer_to": [],
+ "ttl_days": 30,
+ "refreshed_at": "2026-12-30T20:39:24Z",
+ "sources_checked_at": "2026-12-30T20:39:24Z",
+ "refresh_notes": "First edition, by the belt writer. Each fact line matched to text on its cited page on 2026-12-30. fresh_until equals refreshed_at plus ttl_days.",
+ "locale": "en-US",
+ "license": "CC-BY-4.0"
+}
